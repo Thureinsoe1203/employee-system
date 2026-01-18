@@ -1,0 +1,21 @@
+# ===== Java =====
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+
+# ===== Build output =====
+out/
+target/
+
+# ===== OS / WSL =====
+.DS_Store
+Thumbs.db
+
+# ===== Environment =====
+.env
